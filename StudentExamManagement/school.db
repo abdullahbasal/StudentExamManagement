@@ -1,0 +1,14 @@
+﻿File: StudentExamManagement\school.db
+````````
+private DataAccess db = new DataAccess();
+
+db.InitializeDatabase();
+dgvStudents.DataSource = db.GetStudents();
+
+db.AddStudent(first, last, number, dept);
+
+db.UpdateStudent(selectedId, first, last, number, dept);
+
+db.DeleteStudent(selectedId);
+
+dgvStudents.DataSource = db.GetStudents();
